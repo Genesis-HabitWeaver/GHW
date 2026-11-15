@@ -1,0 +1,39 @@
+GHW — Genesis-HabitWeaver 插件合集
+Copyright (C) 2026 Genesis-HabitWeaver contributors
+
+This program is free software: you can redistribute it and/or modify it under
+the terms of the GNU Affero General Public License as published by the Free
+Software Foundation, version 3 only.
+
+This program is distributed in the hope that it will be useful, but WITHOUT
+ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS
+FOR A PARTICULAR PURPOSE. See the GNU Affero General Public License for more
+details.
+
+You should have received a copy of the GNU Affero General Public License along
+with this program. If not, see <https://www.gnu.org/licenses/>.
+
+本合集包含以下组件，均以 AGPL-3.0-only 发布：
+
+  HCC      记忆与人格运行层
+  CAA      生命周期状态机与节律
+  TSD      语音与图片输出
+  G-UI     双端渲染与调控面
+  Octopus  工具桥接
+  Bridge   QQ 双向桥接
+
+第三方组件
+----------
+
+1. TSD Windows x64 运行时包
+   （genesis-habitweaver-tsd-runtime-win-x64-1.0.0.zip）内含 stable-diffusion.cpp
+   与 ggml 的预编译产物，以 MIT 许可分发：
+     stable-diffusion.cpp — Copyright (c) 2023 leejet，全文见
+       TSD/bin/win-x64/vulkan/stable-diffusion.cpp.txt
+     ggml                 — Copyright (c) 2023-2026 The ggml authors，全文见
+       TSD/bin/win-x64/vulkan/ggml.txt
+
+2. G-UI 的客户端 bundle 在运行时依赖 DSH 自带的客户端模块
+   （@deepseek-ai/dsh-client-*），这些模块不随本包分发，按各自许可使用。
+
+3. 各插件 docs/ 中引用的规范、论文与第三方项目，按其原始许可使用。
